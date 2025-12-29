@@ -5,7 +5,7 @@
     font-family: Roboto,'Times New Roman', Times, serif;
 }
 
-img{
+.imgs-container img{
     height: 210px;
     width: 210px;
     border: 2px solid #3882F6;
@@ -19,6 +19,7 @@ img{
     justify-content: space-evenly;
     align-items: center;
     background-color: #1F2937;
+    gap: 250px;
     /* padding: 24px; */
 }
 
@@ -29,7 +30,7 @@ img{
 
 .right{
     display: flex;
-    gap: 15px;
+    gap: 25px;
     padding: 20px;
 }
 
@@ -92,4 +93,25 @@ img{
 
 .info{
     max-width: 210px;
+    margin-bottom: 100px;
+}
+
+.section-three{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #E5E7EB;
+    padding: 150px 330px;
+}
+
+p{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+.quote{
+    align-self: flex-end;
+    font-size: 30px;
+    font-weight: 1000;
 }
