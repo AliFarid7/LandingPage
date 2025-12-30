@@ -104,7 +104,7 @@
     padding: 150px 330px;
 }
 
-p{
+.section-three p{
     font-size: 36px;
     color: #1F2937;
     font-weight: 300;
@@ -114,4 +114,32 @@ p{
     align-self: flex-end;
     font-size: 30px;
     font-weight: 1000;
+}
+
+.section-four{
+    /* height: 200px; */
+    /* width: 400px; */
+    background-color: #3882F6;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 100px 200px;
+    padding: 50px 0;
+    border-radius: 8px;
+    align-items: center;
+}
+
+.cal-to-action-text h2{
+    color: #F9FAF8;
+}
+
+.cal-to-action-text p{
+    color: #E5E7EB;
+}
+
+.button2 button{
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 6px;
+    border-color: white;
+    padding: 5px 25px;
 }
